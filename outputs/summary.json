@@ -1,0 +1,278 @@
+{
+  "provenance": {
+    "source": "UK Contracts Finder OCDS API",
+    "source_url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-09-20T16%3A47%3A58&publishedTo=2026-12-19T16%3A47%3A58&stage=planning%2Ctender%2Caward",
+    "pages_fetched": 30,
+    "retrieved_at": "2026-12-19T16:48:56.416679Z"
+  },
+  "stats": {
+    "notices_scanned": 3000,
+    "duplicate_ocids_skipped": 141,
+    "erp_signals": 10,
+    "pursue": 1,
+    "qualify": 0,
+    "watch": 9,
+    "missing_value": 0,
+    "awarded": 9
+  },
+  "opportunities": [
+    {
+      "ocid": "ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36",
+      "title": "CA18812 - Customer Relationship Management Platform (CRM)",
+      "buyer": "Bedford College",
+      "stage": "tender",
+      "published": "2026-12-10T12:18:13Z",
+      "deadline": "2027-01-11T12:00:00Z",
+      "value_gbp": 800000.0,
+      "matched_terms": [
+        "crm",
+        "customer relationship management",
+        "data migration"
+      ],
+      "relevance": 47,
+      "readiness": 89,
+      "band": "PURSUE",
+      "risks": [
+        "award criteria absent from feed"
+      ],
+      "strengths": [
+        "live tender stage",
+        "published value",
+        "1 tender document(s) linked",
+        "detailed scope description",
+        "22 days to deadline"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36"
+    },
+    {
+      "ocid": "ocds-b5fd17-ad4c6835-9c50-4126-ae5e-76f11557c0b4",
+      "title": "Microsoft Dynamics 365 Business Central  Finance Transformation Programme",
+      "buyer": "JIGSAW HOMES GROUP LIMITED",
+      "stage": "award",
+      "published": "2026-11-27T11:44:11Z",
+      "deadline": "2026-09-01T12:00:00+01:00",
+      "value_gbp": 1366464.0,
+      "matched_terms": [
+        "dynamics 365",
+        "microsoft dynamics"
+      ],
+      "relevance": 50,
+      "readiness": 19,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value",
+        "detailed scope description"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-ad4c6835-9c50-4126-ae5e-76f11557c0b4"
+    },
+    {
+      "ocid": "ocds-b5fd17-9f480448-9690-448e-b346-293f209c4a2b",
+      "title": "Employee Engagement Survey 2026/27",
+      "buyer": "National Audit Office",
+      "stage": "award",
+      "published": "2026-12-09T17:47:59Z",
+      "deadline": "2026-09-16T12:00:00+01:00",
+      "value_gbp": 60768.0,
+      "matched_terms": [
+        "workday"
+      ],
+      "relevance": 25,
+      "readiness": 19,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value",
+        "detailed scope description"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-9f480448-9690-448e-b346-293f209c4a2b"
+    },
+    {
+      "ocid": "ocds-b5fd17-426b37d9-f49e-4036-9c1e-700cbec73949",
+      "title": "Provision of Workday Implementation Partner",
+      "buyer": "Intellectual Property Office",
+      "stage": "award",
+      "published": "2026-12-02T07:35:47Z",
+      "deadline": "2026-11-01T12:00:00Z",
+      "value_gbp": 2097646.0,
+      "matched_terms": [
+        "data migration",
+        "workday"
+      ],
+      "relevance": 39,
+      "readiness": 12,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-426b37d9-f49e-4036-9c1e-700cbec73949"
+    },
+    {
+      "ocid": "ocds-b5fd17-e4321ee0-9b2d-4d21-80b5-c07b70f6d4f7",
+      "title": "SAP Platforms Job Schedular 26 27",
+      "buyer": "H M REVENUE & CUSTOMS",
+      "stage": "award",
+      "published": "2026-12-14T16:26:02Z",
+      "deadline": "2026-11-09T12:00:00Z",
+      "value_gbp": 642315.47,
+      "matched_terms": [
+        "sap"
+      ],
+      "relevance": 25,
+      "readiness": 12,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "thin scope description",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e4321ee0-9b2d-4d21-80b5-c07b70f6d4f7"
+    },
+    {
+      "ocid": "ocds-b5fd17-dac85b80-5b19-447a-9fe1-66f74e3e2db5",
+      "title": "Workday - Licences",
+      "buyer": "Intellectual Property Office",
+      "stage": "award",
+      "published": "2026-11-27T09:31:31Z",
+      "deadline": "2026-10-31T12:00:00Z",
+      "value_gbp": 3388614.14,
+      "matched_terms": [
+        "workday"
+      ],
+      "relevance": 25,
+      "readiness": 12,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-dac85b80-5b19-447a-9fe1-66f74e3e2db5"
+    },
+    {
+      "ocid": "ocds-b5fd17-c7f409b5-7a58-433f-be3b-26646c97b901",
+      "title": "Finance System",
+      "buyer": "Braintree District Council",
+      "stage": "award",
+      "published": "2026-12-10T13:05:21Z",
+      "deadline": "2026-11-02T00:00:00Z",
+      "value_gbp": 700484.5,
+      "matched_terms": [
+        "finance system"
+      ],
+      "relevance": 20,
+      "readiness": 12,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-c7f409b5-7a58-433f-be3b-26646c97b901"
+    },
+    {
+      "ocid": "ocds-b5fd17-fc023591-f405-476d-a8d6-b40c7a62d2e4",
+      "title": "One Advanced Financials - BCH",
+      "buyer": "The Police and Crime Commissioner for Bedfordshire and the Bedfordshire Chief Constable; The Police and Crime Commissioner for Cambridgeshire and the Cambridgeshire Chief Constable; The Police and Crime Commissioner for Hertfordshire and the Hertfordshire",
+      "stage": "award",
+      "published": "2026-12-02T16:52:32Z",
+      "deadline": "2026-11-02T12:00:00Z",
+      "value_gbp": 1480646.49,
+      "matched_terms": [
+        "finance system"
+      ],
+      "relevance": 20,
+      "readiness": 12,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-fc023591-f405-476d-a8d6-b40c7a62d2e4"
+    },
+    {
+      "ocid": "ocds-b5fd17-3c620185-dbfd-4078-92e4-fbed402bb068",
+      "title": "People team HR/payroll system",
+      "buyer": "St Helens College",
+      "stage": "award",
+      "published": "2026-12-17T09:21:32Z",
+      "deadline": "2026-04-08T11:00:00+01:00",
+      "value_gbp": 694686.0,
+      "matched_terms": [
+        "payroll system"
+      ],
+      "relevance": 18,
+      "readiness": 12,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-3c620185-dbfd-4078-92e4-fbed402bb068"
+    },
+    {
+      "ocid": "ocds-b5fd17-86abcb64-aa25-4231-9d6e-feab8179fafd",
+      "title": "FireWatch Renewal (FRS)",
+      "buyer": "West Sussex County Council",
+      "stage": "award",
+      "published": "2026-12-07T10:25:59Z",
+      "deadline": "2025-03-18T12:00:00Z",
+      "value_gbp": 701600.82,
+      "matched_terms": [
+        "hr system"
+      ],
+      "relevance": 18,
+      "readiness": 12,
+      "band": "WATCH",
+      "risks": [
+        "already awarded, use for market learning not pursuit",
+        "no documents in feed, requirements unverified",
+        "award criteria absent from feed",
+        "deadline already passed"
+      ],
+      "strengths": [
+        "published value"
+      ],
+      "source_url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-86abcb64-aa25-4231-9d6e-feab8179fafd"
+    }
+  ]
+}
