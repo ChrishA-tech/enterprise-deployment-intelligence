@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse, csv, json, sys
 from pathlib import Path
 from .brief import build_brief, build_html
+from .ownership import build_ownership_pack
 from .client import fetch_releases
 from .errors import DeploymentIntelligenceError
 from .scoring import analyse
@@ -27,7 +28,10 @@ def main(argv=None) -> int:
         return 2
     (out / "cio-brief.md").write_text(build_brief(items, stats, provenance), encoding="utf-8")
     (out / "dashboard.html").write_text(build_html(items, stats, provenance), encoding="utf-8")
+    pack, ownership = build_ownership_pack(items, stats, provenance)
+    (out / "cio-ownership-pack.md").write_text(pack, encoding="utf-8")
     (out / "summary.json").write_text(json.dumps({"provenance": provenance, "stats": stats,
+        "ownership": ownership,
         "opportunities": [x.to_dict() for x in items]}, indent=2), encoding="utf-8")
     with (out / "opportunities.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=["band", "readiness", "relevance", "buyer", "title", "stage", "value_gbp", "deadline", "matched_terms", "risks"])

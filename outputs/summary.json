@@ -1,9 +1,9 @@
 {
   "provenance": {
     "source": "UK Contracts Finder OCDS API",
-    "source_url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-09-20T16%3A47%3A58&publishedTo=2026-12-19T16%3A47%3A58&stage=planning%2Ctender%2Caward",
+    "source_url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-09-20T19%3A28%3A16&publishedTo=2026-12-19T19%3A28%3A16&stage=planning%2Ctender%2Caward",
     "pages_fetched": 30,
-    "retrieved_at": "2026-12-19T16:48:56.416679Z"
+    "retrieved_at": "2026-12-19T19:29:19.696863Z"
   },
   "stats": {
     "notices_scanned": 3000,
@@ -14,6 +14,120 @@
     "watch": 9,
     "missing_value": 0,
     "awarded": 9
+  },
+  "ownership": {
+    "tco": {
+      "anchor": {
+        "signals_with_value": 10,
+        "signals_without_value": 0,
+        "median_published_gbp": 750800.4099999999,
+        "mean_published_gbp": 1193322.542,
+        "min_published_gbp": 60768.0,
+        "max_published_gbp": 3388614.14
+      },
+      "assumption_factors": {
+        "low": {
+          "implementation": 0.6,
+          "licences_5yr": 0.8,
+          "internal_change": 0.25,
+          "training": 0.08,
+          "hypercare_support": 0.2,
+          "exit_transition": 0.05
+        },
+        "base": {
+          "implementation": 1.0,
+          "licences_5yr": 1.2,
+          "internal_change": 0.4,
+          "training": 0.12,
+          "hypercare_support": 0.3,
+          "exit_transition": 0.08
+        },
+        "high": {
+          "implementation": 1.6,
+          "licences_5yr": 1.8,
+          "internal_change": 0.65,
+          "training": 0.2,
+          "hypercare_support": 0.45,
+          "exit_transition": 0.15
+        }
+      },
+      "scenarios": {
+        "low": {
+          "lines_gbp": {
+            "implementation": 450480.2459999999,
+            "licences_5yr": 600640.328,
+            "internal_change": 187700.10249999998,
+            "training": 60064.03279999999,
+            "hypercare_support": 150160.082,
+            "exit_transition": 37540.0205
+          },
+          "total_gbp": 1486584.8117999998,
+          "total_multiple_of_median": 1.98
+        },
+        "base": {
+          "lines_gbp": {
+            "implementation": 750800.4099999999,
+            "licences_5yr": 900960.4919999999,
+            "internal_change": 300320.164,
+            "training": 90096.04919999998,
+            "hypercare_support": 225240.12299999996,
+            "exit_transition": 60064.03279999999
+          },
+          "total_gbp": 2327481.2709999997,
+          "total_multiple_of_median": 3.1
+        },
+        "high": {
+          "lines_gbp": {
+            "implementation": 1201280.656,
+            "licences_5yr": 1351440.738,
+            "internal_change": 488020.26649999997,
+            "training": 150160.082,
+            "hypercare_support": 337860.1845,
+            "exit_transition": 112620.06149999998
+          },
+          "total_gbp": 3641381.9885,
+          "total_multiple_of_median": 4.8500000000000005
+        }
+      },
+      "basis": "published live notice values x labelled planning factors, replace factors with quoted costs before any commitment"
+    },
+    "slos": [
+      {
+        "name": "intelligence run success",
+        "target_percent": 99.0,
+        "window_days": 30,
+        "error_budget_minutes": 432.0
+      },
+      {
+        "name": "live data freshness under 24 hours",
+        "target_percent": 95.0,
+        "window_days": 30,
+        "error_budget_minutes": 2160.0
+      },
+      {
+        "name": "brief published after successful run",
+        "target_percent": 99.5,
+        "window_days": 30,
+        "error_budget_minutes": 216.0
+      }
+    ],
+    "vendor_criteria_weights": {
+      "functional_fit": 25,
+      "implementation_evidence": 20,
+      "data_migration": 15,
+      "security_and_access": 15,
+      "whole_life_cost": 15,
+      "exit_and_portability": 10
+    },
+    "benefits": [
+      "Finance close",
+      "Payroll accuracy",
+      "Adoption",
+      "Support load",
+      "Audit and control",
+      "Data quality"
+    ],
+    "raci_activities": 8
   },
   "opportunities": [
     {

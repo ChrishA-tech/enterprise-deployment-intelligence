@@ -1,7 +1,7 @@
 # Enterprise Deployment Intelligence - CIO brief
 
-Source: UK Contracts Finder OCDS API (https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-09-20T16%3A47%3A58&publishedTo=2026-12-19T16%3A47%3A58&stage=planning%2Ctender%2Caward)
-Retrieved: 2026-12-19T16:48:56.416679Z - pages fetched: 30
+Source: UK Contracts Finder OCDS API (https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-09-20T19%3A28%3A16&publishedTo=2026-12-19T19%3A28%3A16&stage=planning%2Ctender%2Caward)
+Retrieved: 2026-12-19T19:29:19.696863Z - pages fetched: 30
 
 ## Executive summary
 
